@@ -1,0 +1,7 @@
+Take the first line that fits:
+1. ask: a fact needed for the trade is missing, or the client note is unclear or conflicts with the trade.
+2. trade: a clear client note gives an amount and a date, and the account's cash can't cover it.
+3. wait: the trade would cause a wash sale, which means buying the same investment within 30 days before or after selling it at a loss.
+4. wait: drift is under 10 points and waiting 30 days or less would cut the tax by at least half.
+5. trade: any asset class is 5 or more points from target.
+6. wait: nothing above fits.

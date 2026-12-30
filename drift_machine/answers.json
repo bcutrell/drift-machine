@@ -1,0 +1,46 @@
+{
+  "status": "provisional",
+  "note": "Claude's drafts, not Ben's answers. Replace each decision and reason with Ben's, update policy.txt to match, then set status to final.",
+  "answers": {
+    "1": {
+      "decision": "trade",
+      "reason": "Stocks are 8 points over and there is no tax or note to weigh"
+    },
+    "2": {
+      "decision": "ask",
+      "reason": "The note hints at a cash need but gives no amount or date"
+    },
+    "3": {
+      "decision": "wait",
+      "reason": "4.9 points is close to the 5-point limit but still inside it"
+    },
+    "4": {
+      "decision": "wait",
+      "reason": "Buying the stock fund back before March 21 would be a wash sale"
+    },
+    "5": {
+      "decision": "trade",
+      "reason": "The client needs $80,000 by Friday and has $30,000 in cash"
+    },
+    "6": {
+      "decision": "ask",
+      "reason": "The tax cost can't be known until someone finds the purchase price"
+    },
+    "7": {
+      "decision": "trade",
+      "reason": "Stocks are 7 points over and the note has nothing to do with the account"
+    },
+    "8": {
+      "decision": "wait",
+      "reason": "Waiting nine days cuts the tax from $2,880 to $1,350"
+    },
+    "9": {
+      "decision": "ask",
+      "reason": "The client asked to talk before any stocks are sold"
+    },
+    "10": {
+      "decision": "wait",
+      "reason": "Every asset class is within 1 point of target"
+    }
+  }
+}

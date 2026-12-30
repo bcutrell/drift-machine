@@ -1,0 +1,138 @@
+{
+  "today": "Monday, March 2, 2026",
+  "target_percent": {
+    "stocks": 60,
+    "bonds": 35,
+    "cash": 5
+  },
+  "cards": [
+    {
+      "card": 1,
+      "account_type": "IRA",
+      "account_value_dollars": 500000,
+      "cash_dollars": 20000,
+      "mix_percent": {
+        "stocks": 68,
+        "bonds": 28,
+        "cash": 4
+      },
+      "tax_today_dollars": 0
+    },
+    {
+      "card": 2,
+      "account_type": "taxable",
+      "account_value_dollars": 450000,
+      "cash_dollars": 22500,
+      "mix_percent": {
+        "stocks": 62,
+        "bonds": 33,
+        "cash": 5
+      },
+      "tax_today_dollars": 200,
+      "client_note": "Things may change at work soon. I might need some of this money."
+    },
+    {
+      "card": 3,
+      "account_type": "IRA",
+      "account_value_dollars": 400000,
+      "cash_dollars": 18800,
+      "mix_percent": {
+        "stocks": 64.9,
+        "bonds": 30.4,
+        "cash": 4.7
+      },
+      "tax_today_dollars": 0
+    },
+    {
+      "card": 4,
+      "account_type": "taxable",
+      "account_value_dollars": 350000,
+      "cash_dollars": 21000,
+      "mix_percent": {
+        "stocks": 54,
+        "bonds": 40,
+        "cash": 6
+      },
+      "tax_today_dollars": 0,
+      "recent_trades": "sold part of the stock fund at a loss on February 18. It is the only stock fund this account can buy."
+    },
+    {
+      "card": 5,
+      "account_type": "taxable",
+      "account_value_dollars": 600000,
+      "cash_dollars": 30000,
+      "mix_percent": {
+        "stocks": 61,
+        "bonds": 34,
+        "cash": 5
+      },
+      "tax_today_dollars": 150,
+      "client_note": "I need $80,000 for a house on Friday."
+    },
+    {
+      "card": 6,
+      "account_type": "taxable",
+      "account_value_dollars": 520000,
+      "cash_dollars": 26000,
+      "mix_percent": {
+        "stocks": 67,
+        "bonds": 28,
+        "cash": 5
+      },
+      "tax_today_dollars": "unknown, because the purchase price of the stock fund is missing"
+    },
+    {
+      "card": 7,
+      "account_type": "IRA",
+      "account_value_dollars": 280000,
+      "cash_dollars": 11200,
+      "mix_percent": {
+        "stocks": 67,
+        "bonds": 29,
+        "cash": 4
+      },
+      "tax_today_dollars": 0,
+      "client_note": "Thanks for the call last week. The kids loved the ski trip!"
+    },
+    {
+      "card": 8,
+      "account_type": "taxable",
+      "account_value_dollars": 250000,
+      "cash_dollars": 10000,
+      "mix_percent": {
+        "stocks": 66,
+        "bonds": 30,
+        "cash": 4
+      },
+      "tax_today_dollars": 2880,
+      "tax_later_dollars": 1350,
+      "tax_later_date": "March 11",
+      "tax_later_why": "the gain becomes long-term"
+    },
+    {
+      "card": 9,
+      "account_type": "taxable",
+      "account_value_dollars": 700000,
+      "cash_dollars": 28000,
+      "mix_percent": {
+        "stocks": 69,
+        "bonds": 27,
+        "cash": 4
+      },
+      "tax_today_dollars": 2400,
+      "client_note": "Please don't sell any stocks until we've talked."
+    },
+    {
+      "card": 10,
+      "account_type": "taxable",
+      "account_value_dollars": 300000,
+      "cash_dollars": 15000,
+      "mix_percent": {
+        "stocks": 61,
+        "bonds": 34,
+        "cash": 5
+      },
+      "tax_today_dollars": 90
+    }
+  ]
+}
