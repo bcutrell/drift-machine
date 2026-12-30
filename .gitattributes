@@ -1,0 +1,4 @@
+# These hold draft answers. GitHub folds "generated" files in a diff, so
+# nobody reads them by accident before answering the cards.
+drift_machine/answers.json linguist-generated=true
+drift_machine/policy.txt linguist-generated=true
