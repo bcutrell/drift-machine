@@ -6,7 +6,14 @@ import sys
 import time
 from statistics import median
 
-from .cards import drift_rule, load_cards, load_key, load_policy
+from .cards import (
+    NO_TARGET,
+    drift_rule,
+    has_target,
+    load_cards,
+    load_key,
+    load_policy,
+)
 from .model import (
     COMPARE_MODELS,
     DEFAULT_HOST,
@@ -41,10 +48,13 @@ def run_decide(numbers, model, host):
     print(f"Model: {model}")
     if not final:
         print("The answer key and policy are drafts, so the key stays hidden.")
-    right = 0
+    right = scored = 0
     for number in numbers:
         facts = cards[number]
         print(f"\nCard {number}", flush=True)
+        if not has_target(facts):
+            print(f"  Skipped: {NO_TARGET}")
+            continue
         decision = None
         try:
             answer = decide(facts, policy, model, host)
@@ -62,10 +72,11 @@ def run_decide(numbers, model, host):
                 print(f"  Fact used: {fact['name']} = {fact['value']}")
         print(f"  Drift rule: {drift_rule(facts)}")
         if final:
+            scored += 1
             right += decision == key[number]
             print(f"  Answer key: {key[number]}")
-    if final:
-        print(f"\nModel right on {right} of {len(numbers)}")
+    if scored:
+        print(f"\nModel right on {right} of {scored}")
     return 0
 
 
@@ -86,6 +97,11 @@ def run_model(cards, policy, model, host):
 
 def run_compare(models, host):
     cards, policy = load_cards(), load_policy()
+    for number in [n for n, facts in cards.items() if not has_target(facts)]:
+        print(f"Card {number} skipped: {NO_TARGET}", file=sys.stderr)
+        del cards[number]
+    if not cards:
+        return 1
     key, final = load_key()
     rule = {number: drift_rule(facts) for number, facts in cards.items()}
     columns, times, failed = {"drift rule": rule}, {"drift rule": "-"}, False

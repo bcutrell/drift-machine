@@ -38,6 +38,10 @@ python3 -m drift_machine compare
 
 Together the four [Qwen3.5 downloads](https://ollama.com/library/qwen3.5) take about 14 to 16 GB of disk. To compare others, name them: `compare qwen3.5:2b qwen3.5:4b`. A model you haven't pulled is left out. Loading time isn't counted.
 
+## Accounts without a target
+
+`target_percent` is optional for each account in `cards.json`. Without it, the program doesn't calculate drift or guess a target. It says "no target, not supported yet" and never sends the account to the model. All ten cards have a target.
+
 ## Answer the cards first
 
 `answers.json` and `policy.txt` in `drift_machine/` hold draft answers and the draft policy behind them. Answer the cards before you open either file. While the key is a draft, `decide` keeps it hidden and `compare` shows only how many answers match, never which ones.

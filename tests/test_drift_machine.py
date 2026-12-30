@@ -47,6 +47,19 @@ class CardTests(unittest.TestCase):
             facts = {"largest_drift_points": Decimal(points)}
             self.assertEqual(cards.drift_rule(facts), expected)
 
+    def test_no_target_means_no_drift(self):
+        card = {
+            "account_type": "IRA",
+            "account_value_dollars": 1000,
+            "cash_dollars": 100,
+            "mix_percent": {"stocks": 80, "bonds": 10, "cash": 10},
+            "tax_today_dollars": 0,
+        }
+        facts = cards._facts(card, "today")
+        self.assertFalse([name for name in facts if "drift" in name or "target" in name])
+        self.assertEqual(facts["stocks_percent"], 80)
+        self.assertEqual(cards.drift_rule(facts), cards.NO_TARGET)
+
     def test_key_covers_every_card(self):
         key, _ = cards.load_key()
         self.assertEqual(list(key), list(range(1, 11)))
@@ -147,6 +160,19 @@ class CommandTests(unittest.TestCase):
         self.assertIn("Model right on 1 of 1", out)
         _, out, _ = self.run_cli("decide", "1", content="oops", key=key)
         self.assertIn("Model right on 0 of 1", out)
+
+    def test_no_target_never_reaches_the_model(self):
+        loaded = cards.load_cards()
+        del loaded[1]["largest_drift_points"]
+        self.server.seen = None
+        with mock.patch.object(cli, "load_cards", return_value=loaded):
+            code, out, _ = self.run_cli("decide", "1", content=self.answer())
+            self.assertIsNone(self.server.seen)
+            self.assertEqual(code, 0)
+            self.assertIn("no target, not supported yet", out)
+            _, out, err = self.run_cli("compare", "small", content=self.answer())
+        self.assertIn("Card 1 skipped", err)
+        self.assertIn("of 9", out)
 
     def test_missing_model(self):
         code, _, err = self.run_cli("decide", "1", "--model", "missing")

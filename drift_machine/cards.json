@@ -1,10 +1,5 @@
 {
   "today": "Monday, March 2, 2026",
-  "target_percent": {
-    "stocks": 60,
-    "bonds": 35,
-    "cash": 5
-  },
   "cards": [
     {
       "card": 1,
@@ -16,6 +11,11 @@
         "bonds": 28,
         "cash": 4
       },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
+      },
       "tax_today_dollars": 0
     },
     {
@@ -26,6 +26,11 @@
       "mix_percent": {
         "stocks": 62,
         "bonds": 33,
+        "cash": 5
+      },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
         "cash": 5
       },
       "tax_today_dollars": 200,
@@ -41,6 +46,11 @@
         "bonds": 30.4,
         "cash": 4.7
       },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
+      },
       "tax_today_dollars": 0
     },
     {
@@ -53,6 +63,11 @@
         "bonds": 40,
         "cash": 6
       },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
+      },
       "tax_today_dollars": 0,
       "recent_trades": "sold part of the stock fund at a loss on February 18. It is the only stock fund this account can buy."
     },
@@ -64,6 +79,11 @@
       "mix_percent": {
         "stocks": 61,
         "bonds": 34,
+        "cash": 5
+      },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
         "cash": 5
       },
       "tax_today_dollars": 150,
@@ -79,6 +99,11 @@
         "bonds": 28,
         "cash": 5
       },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
+      },
       "tax_today_dollars": "unknown, because the purchase price of the stock fund is missing"
     },
     {
@@ -90,6 +115,11 @@
         "stocks": 67,
         "bonds": 29,
         "cash": 4
+      },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
       },
       "tax_today_dollars": 0,
       "client_note": "Thanks for the call last week. The kids loved the ski trip!"
@@ -103,6 +133,11 @@
         "stocks": 66,
         "bonds": 30,
         "cash": 4
+      },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
       },
       "tax_today_dollars": 2880,
       "tax_later_dollars": 1350,
@@ -119,6 +154,11 @@
         "bonds": 27,
         "cash": 4
       },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
+        "cash": 5
+      },
       "tax_today_dollars": 2400,
       "client_note": "Please don't sell any stocks until we've talked."
     },
@@ -130,6 +170,11 @@
       "mix_percent": {
         "stocks": 61,
         "bonds": 34,
+        "cash": 5
+      },
+      "target_percent": {
+        "stocks": 60,
+        "bonds": 35,
         "cash": 5
       },
       "tax_today_dollars": 90
